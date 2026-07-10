@@ -1,0 +1,62 @@
+{
+  "name": "kardopp-language",
+  "displayName": "Kardo++ Language Support",
+  "description": "Syntax highlighting and a Run button for Kardo++ (.kpp) files",
+  "version": "0.0.2",
+  "publisher": "your-publisher-name",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": ["Programming Languages"],
+  "main": "./extension.js",
+  "activationEvents": [
+    "onLanguage:kardopp"
+  ],
+  "contributes": {
+    "languages": [
+      {
+        "id": "kardopp",
+        "aliases": ["Kardo++", "kardopp"],
+        "extensions": [".kpp"],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "kardopp",
+        "scopeName": "source.kardopp",
+        "path": "./syntaxes/kardopp.tmLanguage.json"
+      }
+    ],
+    "commands": [
+      {
+        "command": "kardopp.runFile",
+        "title": "Run Kardo++ File",
+        "icon": "$(play)"
+      }
+    ],
+    "menus": {
+      "editor/title": [
+        {
+          "command": "kardopp.runFile",
+          "when": "resourceLangId == kardopp",
+          "group": "navigation"
+        }
+      ],
+      "commandPalette": [
+        {
+          "command": "kardopp.runFile",
+          "when": "resourceLangId == kardopp"
+        }
+      ]
+    },
+    "keybindings": [
+      {
+        "command": "kardopp.runFile",
+        "key": "ctrl+f5",
+        "mac": "cmd+f5",
+        "when": "resourceLangId == kardopp"
+      }
+    ]
+  }
+}

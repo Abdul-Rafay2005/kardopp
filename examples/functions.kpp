@@ -1,0 +1,27 @@
+// Demonstrates functions, recursion, and closures
+kaam add(a, b) {
+    wapis bhejo a + b
+}
+
+kaam factorial(n) {
+    agar (n <= 1) {
+        wapis bhejo 1
+    }
+    wapis bhejo n * factorial(n - 1)
+}
+
+kaam makeCounter() {
+    Assign karo count = 0
+    kaam increment() {
+        count = count + 1
+        wapis bhejo count
+    }
+    wapis bhejo increment
+}
+
+print kardo please add(3, 4)
+print kardo please factorial(6)
+
+Assign karo counter = makeCounter()
+print kardo please counter()
+print kardo please counter()

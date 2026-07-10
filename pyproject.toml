@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kardopp-lang"
+version = "0.1.0"
+description = "Kardo++: an interpreted programming language with Urdu/Hinglish keywords"
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+authors = [{ name = "Kardo++ contributors" }]
+keywords = ["kardopp", "programming-language", "interpreter", "kpp"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Interpreters",
+    "Intended Audience :: Developers",
+]
+
+[project.urls]
+Homepage = "https://github.com/your-username/kardopp"
+Repository = "https://github.com/your-username/kardopp"
+
+# This is the key part: after `pip install .` (or `pip install kardopp-lang`
+# once published to PyPI), a `kardopp` command becomes available on PATH,
+# just like `python`, `node`, or `gcc` are.
+[project.scripts]
+kardopp = "kardopp.main:cli_entry"
+
+[tool.setuptools]
+packages = ["kardopp"]

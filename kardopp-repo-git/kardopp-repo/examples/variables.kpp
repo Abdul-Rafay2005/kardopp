@@ -1,9 +1,0 @@
-// Demonstrates variable declaration and mutation
-Assign karo x = 5
-Assign karo name = "Kardo++"
-
-print kardo please x
-print kardo please name
-
-x = x + 100
-print kardo please x

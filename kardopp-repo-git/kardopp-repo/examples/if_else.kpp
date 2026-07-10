@@ -1,9 +1,0 @@
-// Demonstrates conditionals
-Assign karo age = 20
-
-agar (age >= 18) {
-    print kardo please "You are an adult"
-}
-warna {
-    print kardo please "You are a minor"
-}
